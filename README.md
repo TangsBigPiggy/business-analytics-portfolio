@@ -8,6 +8,18 @@ The work is intended for hiring managers, business leaders, and clients evaluati
 
 ## Featured cases
 
+### 03 · 电商服饰品类销售结构与库存健康度分析
+
+**核心问题：** 当前主推品类中，哪些SKU存在高销量低周转或低销量高库存风险？应如何调整补货与促销优先级以改善库存效率与毛利贡献？
+
+基于电商服饰品类数据，通过销量贡献、库存周转天数与毛利率的交叉拆解，识别需优先关注的SKU，并给出补货与清仓建议。分析控制解读边界，不作因果推断。
+
+**Deliverables:** [案例说明](03-apparel-category-inventory/README.md) · [方法说明](03-apparel-category-inventory/METHOD.md)
+
+**Tools:** SQL · Python · Excel
+
+---
+
 ### 02 · Uber NYC — Marketplace Growth Quality & Service Efficiency
 
 [![Uber NYC marketplace dashboard preview](02-uber-nyc-growth-quality/assets/dashboard/dashboard-cover-en.jpg)](https://raw.githack.com/TangsBigPiggy/business-analytics-portfolio/main/02-uber-nyc-growth-quality/dashboard/uber_nyc_final_dashboard.html?lang=en#page-1)
